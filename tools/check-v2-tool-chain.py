@@ -122,7 +122,7 @@ def start_http(state):
 
 
 def extract_phone_tools(root):
-    runtime = (root / "app/src/main/java/com/laoxi/opencodefree/OpenCodeRuntime.java").read_text(encoding="utf-8")
+    runtime = (root / "app/src/main/java/io/github/iamsbbushi/pocketagent/OpenCodeRuntime.java").read_text(encoding="utf-8")
     match = re.search(r'private static final String PHONE_TOOLS = """\s*\n(.*?)\n\s*""";', runtime, re.S)
     if not match:
         raise RuntimeError("PHONE_TOOLS source not found")

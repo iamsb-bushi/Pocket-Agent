@@ -1,12 +1,14 @@
 # Pocket Agent 1.0
 
+**简体中文** | [English](README_EN.md)
+
 Pocket Agent 是一个独立的 Android 竖屏 AI 对话与手机任务应用，使用随包提供的 OpenCode 2.2.6 运行时。它与旧版 OpenCode Phone 是不同的 Android 包，不会覆盖旧应用或自动读取旧应用的数据。
 
 > **仅配置 DeepSeek 官方按量计费 API。** 首次使用须自行提供 DeepSeek API Key；聊天、工具循环、标题、图像识别和上下文压缩都可能产生费用。实际计费、余额和价格以 [DeepSeek 官方定价](https://api-docs.deepseek.com/quick_start/pricing/)为准。
 
 ## 1.0 的边界
 
-- Android 应用 ID：com.laoxi.pocketagent；版本号 1.0，versionCode 为 1；仅 arm64-v8a。
+- Android 应用 ID：io.github.iamsbbushi.pocketagent；版本号 1.0，versionCode 为 1；仅 arm64-v8a。
 - 主界面可选择 deepseek/deepseek-flash 和 deepseek/deepseek-v4-pro。Flash 支持图像输入；Pro 作为文本模型使用，具体能力以 DeepSeek 当前文档为准。
 - 应用发送、OCR 和手动压缩入口均检查模型和 API Key；OpenCode 的 provider policy 禁用其他 provider、OpenCode 免费接入及其网络搜索入口。应用不刷新或提供 OpenCode 免费模型目录。
 - 旧的对外 OpenAI 兼容本地 API / 反向代理服务和 DeepSeek 本地密钥转发桥已移除。内置引擎和手机工具仍在 127.0.0.1 上使用带随机令牌或密码的**内部通信**。
@@ -51,7 +53,7 @@ python tools/fetch-paid-engine.py --archive /path/to/cli-linux-arm64-musl-2.2.6.
 node --test tools/test-native-stream.mjs tools/test-v2-stream.mjs tools/test-phone-policy.mjs
 ~~~
 
-Windows 用户可使用 gradlew.bat。Debug APK 位于 app/build/outputs/apk/debug/app-debug.apk；debug 签名仅用于测试。引擎的其他依赖、工具链和许可证说明在 app/src/main/assets/OPEN_SOURCE_NOTICES.txt 及 app/src/main/assets/licenses/。
+Windows 用户可使用 gradlew.bat；如果 Android AIDL 编译器因中文临时路径报编码错误，请先将 TEMP、TMP 和 Java 临时目录设为纯英文路径。Debug APK 位于 app/build/outputs/apk/debug/app-debug.apk；debug 签名仅用于测试。引擎的其他依赖、工具链和许可证说明在 app/src/main/assets/OPEN_SOURCE_NOTICES.txt 及 app/src/main/assets/licenses/。
 
 ### 离线模型链路验证
 

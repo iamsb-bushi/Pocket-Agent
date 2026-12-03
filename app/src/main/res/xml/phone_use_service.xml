@@ -8,4 +8,4 @@
     android:canRetrieveWindowContent="true"
     android:description="@string/phone_use_service_description"
     android:notificationTimeout="80"
-    android:settingsActivity="com.laoxi.opencodefree.MainActivity" />
+    android:settingsActivity="io.github.iamsbbushi.pocketagent.MainActivity" />

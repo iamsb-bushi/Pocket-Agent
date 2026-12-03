@@ -19,7 +19,7 @@
 
     <application
         tools:targetApi="28"
-        android:appComponentFactory="com.laoxi.opencodefree.PhoneAppComponentFactory"
+        android:appComponentFactory="io.github.iamsbbushi.pocketagent.PhoneAppComponentFactory"
         android:allowBackup="true"
         android:fullBackupContent="@xml/backup_rules"
         android:dataExtractionRules="@xml/data_extraction_rules"

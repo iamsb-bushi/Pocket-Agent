@@ -31,7 +31,7 @@ abstract class AndroidSdkXmlFactories : AsmClassVisitorFactory<InstrumentationPa
                             else -> null
                         }
                         if (opcode == Opcodes.INVOKESTATIC && methodName == "newInstance" && methodDescriptor.startsWith("()") && replacement != null) {
-                            super.visitMethodInsn(opcode, "com/laoxi/opencodefree/AndroidXmlFactories", replacement, methodDescriptor, false)
+                            super.visitMethodInsn(opcode, "io/github/iamsbbushi/pocketagent/AndroidXmlFactories", replacement, methodDescriptor, false)
                         } else super.visitMethodInsn(opcode, owner, methodName, methodDescriptor, isInterface)
                     }
                 }
@@ -46,11 +46,11 @@ androidComponents {
 }
 
 android {
-    namespace = "com.laoxi.opencodefree"
+    namespace = "io.github.iamsbbushi.pocketagent"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.laoxi.pocketagent"
+        applicationId = "io.github.iamsbbushi.pocketagent"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
