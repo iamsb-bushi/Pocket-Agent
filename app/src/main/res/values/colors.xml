@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FFFFFFFF</color>
+    <color name="card">#FFFFFFFF</color>
+    <color name="primary">#315DC4</color>
+    <color name="primary_dark">#2449A5</color>
+    <color name="text">#1C1C1C</color>
+    <color name="muted">#616161</color>
+    <color name="border">#E8E8E8</color>
+    <color name="composer_border">#D5D5D5</color>
+    <color name="chat_panel">#F7F7F7</color>
+    <color name="success">#147D45</color>
+    <color name="error">#B42318</color>
+    <color name="user_bubble">#F2F2F2</color>
+    <color name="assistant_bubble">#FFFFFF</color>
+</resources>

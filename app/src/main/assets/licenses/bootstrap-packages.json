@@ -1,0 +1,228 @@
+{
+  "asset": "opencode-bootstrap-1.18.34.zip",
+  "asset_sha256": "656a44e3417d57528a59be4d563990609c75afd345686e799bd74109a8c8389c",
+  "packages": [
+    {
+      "name": "@ai-sdk/provider",
+      "version": "3.0.8",
+      "license": "Apache-2.0",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/vercel/ai.git"
+      }
+    },
+    {
+      "name": "@msgpackr-extract/msgpackr-extract-linux-arm64",
+      "version": "3.0.4",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "http://github.com/kriszyp/msgpackr-extract"
+      }
+    },
+    {
+      "name": "@opencode-ai/plugin",
+      "version": "1.18.34",
+      "license": "MIT"
+    },
+    {
+      "name": "@opencode-ai/sdk",
+      "version": "1.18.34",
+      "license": "MIT"
+    },
+    {
+      "name": "@standard-schema/spec",
+      "version": "1.1.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/standard-schema/standard-schema"
+      }
+    },
+    {
+      "name": "cross-spawn",
+      "version": "7.0.6",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git@github.com:moxystudio/node-cross-spawn.git"
+      }
+    },
+    {
+      "name": "detect-libc",
+      "version": "2.1.2",
+      "license": "Apache-2.0",
+      "repository": {
+        "type": "git",
+        "url": "git://github.com/lovell/detect-libc.git"
+      }
+    },
+    {
+      "name": "effect",
+      "version": "4.0.0-beta.83",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/Effect-TS/effect-smol.git",
+        "directory": "packages/effect"
+      }
+    },
+    {
+      "name": "fast-check",
+      "version": "4.10.2",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dubzzz/fast-check.git",
+        "directory": "packages/fast-check"
+      }
+    },
+    {
+      "name": "find-my-way-ts",
+      "version": "0.1.6",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/tim-smart/find-my-way-ts.git"
+      }
+    },
+    {
+      "name": "ini",
+      "version": "7.0.0",
+      "license": "ISC",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/npm/ini.git"
+      }
+    },
+    {
+      "name": "isexe",
+      "version": "2.0.0",
+      "license": "ISC",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/isaacs/isexe.git"
+      }
+    },
+    {
+      "name": "json-schema",
+      "version": "0.4.0",
+      "license": "(AFL-2.1 OR BSD-3-Clause)",
+      "repository": {
+        "type": "git",
+        "url": "http://github.com/kriszyp/json-schema"
+      }
+    },
+    {
+      "name": "kubernetes-types",
+      "version": "1.30.0",
+      "license": "Apache-2.0",
+      "repository": "https://github.com/silverlyra/kubernetes-types"
+    },
+    {
+      "name": "msgpackr-extract",
+      "version": "3.0.4",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "http://github.com/kriszyp/msgpackr-extract"
+      }
+    },
+    {
+      "name": "msgpackr",
+      "version": "2.1.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "http://github.com/kriszyp/msgpackr"
+      }
+    },
+    {
+      "name": "multipasta",
+      "version": "0.2.8",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/tim-smart/multipasta.git"
+      }
+    },
+    {
+      "name": "node-gyp-build-optional-packages",
+      "version": "5.2.2",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/prebuild/node-gyp-build.git"
+      }
+    },
+    {
+      "name": "path-key",
+      "version": "3.1.1",
+      "license": "MIT",
+      "repository": "sindresorhus/path-key"
+    },
+    {
+      "name": "pure-rand",
+      "version": "8.4.2",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dubzzz/pure-rand.git"
+      }
+    },
+    {
+      "name": "shebang-command",
+      "version": "2.0.0",
+      "license": "MIT",
+      "repository": "kevva/shebang-command"
+    },
+    {
+      "name": "shebang-regex",
+      "version": "3.0.0",
+      "license": "MIT",
+      "repository": "sindresorhus/shebang-regex"
+    },
+    {
+      "name": "toml",
+      "version": "4.3.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git://github.com/BinaryMuse/toml-node.git"
+      }
+    },
+    {
+      "name": "uuid",
+      "version": "14.0.2",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/uuidjs/uuid.git"
+      }
+    },
+    {
+      "name": "which",
+      "version": "2.0.2",
+      "license": "ISC",
+      "repository": {
+        "type": "git",
+        "url": "git://github.com/isaacs/node-which.git"
+      }
+    },
+    {
+      "name": "yaml",
+      "version": "2.9.1",
+      "license": "ISC",
+      "repository": "github:eemeli/yaml"
+    },
+    {
+      "name": "zod",
+      "version": "4.1.8",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/colinhacks/zod.git"
+      }
+    }
+  ]
+}

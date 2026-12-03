@@ -1,0 +1,4 @@
+Eclipse ECJ 3.18.0 is redistributed under EPL-2.0 without source modifications.
+Full corresponding source is available under EPL-2.0 and included in the deliverable source bundle: third_party/android-development/ecj-3.18.0-sources.jar
+Upstream source: https://repo.maven.apache.org/maven2/org/eclipse/jdt/ecj/3.18.0/ecj-3.18.0-sources.jar
+Compiler: https://github.com/eclipse-jdt/eclipse.jdt.core

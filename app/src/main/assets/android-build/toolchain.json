@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "compile_sdk": 34,
+  "java_source": 8,
+  "ecj": "3.18.0",
+  "d8": "8.2.47",
+  "androidide_build_tools": "34.0.4",
+  "apksig": "8.2.2",
+  "source_urls": [
+    "https://github.com/AndroidIDEOfficial/androidide-tools/releases/tag/v34.0.4",
+    "https://repo.maven.apache.org/maven2/org/eclipse/jdt/ecj/3.18.0/",
+    "https://dl.google.com/dl/android/maven2/com/android/tools/r8/8.2.47/",
+    "https://dl.google.com/dl/android/maven2/com/android/tools/build/apksig/8.2.2/"
+  ],
+  "files": {
+    "libandroid_aapt2.so": {
+      "bytes": 4588600,
+      "sha256": "be2cea61814678f7a9e61bf818a6666e6097a7d67d6c19498a4d7aa690bc4151"
+    },
+    "libandroid_zipalign.so": {
+      "bytes": 1025136,
+      "sha256": "cb9486230c1589d065eacfd6c294a628eb1f94c941be0a48862562d75a406d57"
+    },
+    "r8-8.2.47.jar": {
+      "bytes": 15298967,
+      "sha256": "a1809af644056119947b3e385fd9983d2f00a78ff2d02f7ba900a2ad9563e15d"
+    },
+    "android-api34.jar": {
+      "bytes": 26361808,
+      "sha256": "6cea1df3efb77103ac3e2beb9bf4718964b0e0869ab16d39d29d5cbae1c147ad"
+    },
+    "ecj-3.18.0.jar": {
+      "bytes": 2870966,
+      "sha256": "69dad18a1fcacd342a7d44c5abf74f50e7529975553a24c64bce0b29b86af497"
+    }
+  }
+}

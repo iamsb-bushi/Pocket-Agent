@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocket Agent</string>
+    <string name="phone_use_service_description">让 Pocket Agent 读取当前界面并执行点击、输入、滑动和应用切换。</string>
+    <string name="model_catalog_loading">仅支持 DeepSeek 官方付费 API</string>
+    <string name="model_catalog_refresh_description">DeepSeek 官方付费 API 提示</string>
+</resources>

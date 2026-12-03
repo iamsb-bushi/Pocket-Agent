@@ -1,0 +1,56 @@
+OpenCode Phone third-party notices
+=================================
+
+This APK embeds OpenCode 2.2.6 (including its Bun runtime), Alpine musl
+1.2.5-r12, libgcc/libstdc++ 14.2.0-r6, and Shizuku API/Provider 13.1.5.
+
+The retained opencode-bootstrap-1.18.34.zip supplies pinned Zod/schema helper
+packages for legacy tool declarations. It is not the running engine or the V2
+plugin API. @opencode-ai/plugin 1.18.34 and its locked dependency inventory
+remain included for those declarations.
+
+The OpenCode ELF changes only rename DT_NEEDED library strings for Android
+packaging. The musl loader's otherwise unusable localhost DNS fallback is
+changed to 1.1.1.1. See tools/pack-native-runtime.py and NATIVE_RUNTIME.md
+in the source package for the exact reproducible changes and SHA-256 pins.
+OpenCode model authentication, client identity and TLS behavior are unchanged.
+
+licenses/OpenCode-MIT.txt       OpenCode MIT notice
+licenses/Bun-LICENSE.md         Bun and bundled component license notice
+licenses/musl-COPYRIGHT.txt     musl copyright and component notices
+licenses/GCC-GPLv3.txt          GCC runtime GPLv3 text
+licenses/GCC-Runtime-Exception.txt  GCC Runtime Library Exception 3.1
+licenses/Shizuku-MIT.txt        Shizuku API/Provider MIT notice
+licenses/bootstrap-packages.json  exact JS dependency package/license inventory
+
+The offline opencode-bootstrap-1.18.34.zip additionally contains dependency
+package metadata, package-lock.json and the upstream license files shipped
+by those packages. OpenCode also supplies @opencode-ai/plugin and its SDK.
+
+Primary upstream source locations:
+https://github.com/anomalyco/opencode/tree/v2.2.6
+https://registry.npmjs.org/@opencode/cli-linux-arm64-musl/2.2.6
+https://github.com/oven-sh/bun
+https://git.musl-libc.org/cgit/musl/tag/?h=v1.2.5
+https://gcc.gnu.org/releases.html
+https://github.com/gcc-mirror/gcc/tree/releases/gcc-14.2.0
+https://github.com/RikkaApps/Shizuku-API
+https://gitlab.alpinelinux.org/alpine/aports/-/tree/1546f29a1fd233db15464ce000b6247ed71b31e7/main/musl
+https://gitlab.alpinelinux.org/alpine/aports/-/tree/fbf60319be3bbaf6dd32ef55cc6fb7189e05c266/main/gcc
+
+Native runtime source packages and Alpine build/patch references are listed
+in NATIVE_RUNTIME.md. Project MIT licensing does not replace the licenses
+of the bundled native libraries or JavaScript dependencies.
+
+AndroidX annotation (Apache-2.0) is a build-time annotation dependency.
+AndroidX test and JUnit are test-only dependencies, not the main APK runtime.
+
+2.3.0 bundled Linux userland:
+- Alpine BusyBox 1.37.0-r20 (GPL-2.0-only): licenses/BusyBox-GPLv2.txt and
+  licenses/busybox-1.37.0-r20-source.zip contain complete upstream source,
+  Alpine build configuration and patches. Reproducible ELF DT_NEEDED renaming:
+  tools/pack-linux-userland.py, source references and hashes: LINUX_RUNTIME.md.
+- ripgrep 14.1.1-r0: licenses/ripgrep-MIT.txt, licenses/ripgrep-UNLICENSE.txt.
+- PCRE2 10.46-r0: licenses/pcre2-LICENCE.txt, licenses/pcre2-COPYING.txt.
+- linux_exec.c is this project's MIT-licensed launcher, built with Android NDK.
+These packages do not turn the app into a root shell or a full Linux distribution.

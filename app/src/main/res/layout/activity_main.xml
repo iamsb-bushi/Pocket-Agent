@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/appRoot" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:orientation="vertical">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="58dp" android:gravity="center_vertical" android:paddingHorizontal="8dp"
+        android:orientation="horizontal" android:background="@color/bg">
+        <Button android:id="@+id/historyButton" style="@style/ChatIconButton"
+            android:foreground="@drawable/chat_icon_sidebar" android:contentDescription="对话历史" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:paddingHorizontal="4dp" android:orientation="vertical">
+            <TextView android:id="@+id/conversationTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="新对话" android:textSize="16sp" android:fontFamily="sans-serif-medium" android:textColor="@color/text"
+                android:maxLines="1" android:ellipsize="end" />
+            <TextView android:id="@+id/conversationSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Pocket Agent" android:textSize="11sp" android:textColor="@color/muted"
+                android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <Button android:id="@+id/newChatButton" style="@style/ChatIconButton"
+            android:foreground="@drawable/chat_icon_new" android:contentDescription="新建对话" />
+        <Button android:id="@+id/storageButton" style="@style/ChatIconButton"
+            android:foreground="@drawable/chat_icon_folder" android:contentDescription="记忆、文件、Linux 与搜索" />
+        <Button android:id="@+id/settingsButton" style="@style/ChatIconButton"
+            android:foreground="@drawable/chat_icon_settings" android:contentDescription="DeepSeek 与网络设置" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border"
+        android:importantForAccessibility="no" />
+
+    <ScrollView android:id="@+id/chatScroll" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false"
+        android:paddingHorizontal="16dp" android:scrollbarStyle="outsideOverlay">
+        <LinearLayout android:id="@+id/chatMessages" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingTop="12dp" android:paddingBottom="12dp" />
+    </ScrollView>
+
+    <LinearLayout android:id="@+id/composer" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="12dp" android:paddingTop="4dp" android:paddingBottom="6dp"
+        android:background="@color/bg">
+        <com.laoxi.opencodefree.BoundedScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fillViewport="false" android:scrollbars="vertical">
+            <LinearLayout android:id="@+id/attachmentDrafts" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:visibility="gone" />
+        </com.laoxi.opencodefree.BoundedScrollView>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/chat_composer_background" android:padding="4dp">
+            <EditText android:id="@+id/chatInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@android:color/transparent" android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:paddingTop="9dp" android:paddingBottom="6dp"
+                android:hint="输入问题，或描述要完成的任务" android:textSize="15sp" android:textColor="@color/text"
+                android:textColorHint="@color/muted" android:gravity="top|start" android:inputType="textCapSentences|textMultiLine"
+                android:minHeight="44dp" android:minLines="1" android:maxLines="5" />
+            <LinearLayout android:id="@+id/composerControls" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:orientation="horizontal">
+                <Button android:id="@+id/attachButton" style="@style/ChatIconButton"
+                    android:foreground="@drawable/chat_icon_plus" android:contentDescription="上传文件或图片" />
+                <Spinner android:id="@+id/modelSpinner" android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1" android:contentDescription="选择本对话的模型" />
+                <Button android:id="@+id/phoneModeButton" style="@style/ChatChipButton"
+                    android:text="聊天 ▾" android:contentDescription="选择本对话的模式" />
+                <Button android:id="@+id/contextUsageButton" style="@style/ChatIconButton" android:layout_width="52dp"
+                    android:gravity="center" android:text="上下文\n—" android:textSize="10sp"
+                    android:textAllCaps="false" android:singleLine="false" android:maxLines="2"
+                    android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="10sp"
+                    android:autoSizeStepGranularity="1sp" android:textColor="@color/muted"
+                    android:contentDescription="查看上下文占用与压缩" />
+                <Button android:id="@+id/sendButton" style="@style/ChatIconButton" android:layout_width="48dp"
+                    android:background="@drawable/chat_send_background"
+                    android:foreground="@drawable/chat_icon_send" android:contentDescription="发送消息" />
+                <Button android:id="@+id/stopAgentButton" style="@style/ChatIconButton" android:layout_width="48dp"
+                    android:background="@drawable/chat_send_background"
+                    android:foreground="@drawable/chat_icon_stop" android:contentDescription="停止回复或手机任务"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:id="@+id/modelCatalogStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/model_catalog_loading" android:textSize="11sp" android:textColor="@color/muted"
+            android:gravity="center" android:maxLines="1" android:ellipsize="end" android:paddingTop="4dp"
+            android:contentDescription="@string/model_catalog_refresh_description" />
+        <TextView android:id="@+id/connectionStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="10sp" android:textColor="@color/muted" android:gravity="center"
+            android:maxLines="2" android:ellipsize="end" />
+    </LinearLayout>
+</LinearLayout>
